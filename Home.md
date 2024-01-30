@@ -1,5 +1,3 @@
-Welcome to the Prompt-Engineering-Mastery wiki!
-
 <div align="center">
   <h1>Table of Contents</h1>
 </div>
