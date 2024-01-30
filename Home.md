@@ -1,6 +1,10 @@
 Welcome to the Prompt-Engineering-Mastery wiki!
 
-## **Fundamentals of Prompt Engineering**
+<div align="center">
+  <h1>Table of Contents</h1>
+</div>
+
+## **1. Fundamentals of Prompt Engineering**
 
 ### **Basic Level**
 
@@ -37,6 +41,7 @@ Welcome to the Prompt-Engineering-Mastery wiki!
     - [Emotional Intelligence](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/I3.2-%E2%80%90-Emotional-Intelligence)
     - [Semantic Consistency](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/I3.3-%E2%80%90-Semantic-Consistency)
     - [Few-Shot Learning in Conversations](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/I3.4-%E2%80%90-Few%E2%80%90Shot-Learning-in-Conversations)
+    - [Zero-Shot Prompting](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/I3.5-%E2%80%90-Zero%E2%80%90Shot-Prompting)
     - [Methodologies](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/I3.6-%E2%80%90-Conversational-Logic-Methodologies)
 - **Applications**
     - [Advanced Contextual Conversations](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/I4.1-%E2%80%90-Advanced-Contextual-Conversations)
@@ -92,6 +97,7 @@ Welcome to the Prompt-Engineering-Mastery wiki!
     - [Tool Synergy](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/E3.2-%E2%80%90-Tool-Synergy)
     - [Advanced Application Development](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/E3.3-%E2%80%90-Advanced-Application-Development)
     - [Approaches](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/E3.4-%E2%80%90-Approaches)
+    - [Prompt Template Conversion](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/E3.5-%E2%80%90-Prompt-Template-Conversion)
 - **Applications**
     - [Expert System Integration](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/E4.1-%E2%80%90-Expert-System-Integration)
     - [Cross-Domain Knowledge Synthesis](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/E4.2-%E2%80%90-Cross%E2%80%90Domain-Knowledge-Synthesis)
@@ -122,7 +128,9 @@ Welcome to the Prompt-Engineering-Mastery wiki!
     - [Behavioral Pattern Recognition](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/M4.4-%E2%80%90-Behavioral-Pattern-Recognition)
     - [AI Behavior Exploration](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/M4.5-%E2%80%90-AI-Behavior-Exploration)
 
-## **Advanced Prompt Engineering Principles**
+---
+
+## **2. Advanced Prompt Engineering Principles**
 
 ### Solution Space and Action Space
 
@@ -134,13 +142,16 @@ Welcome to the Prompt-Engineering-Mastery wiki!
 
 - [Guiding AI with Operational Context](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/PE2.1-%E2%80%90-Guiding-AI-with-Operational-Context)
 - [Balancing Explicit and Implicit Instructions](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/PE2.2-%E2%80%90-Balancing-Explicit-and-Implicit-Instructions)
+- [Meta-Context in Conversational AI](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/PE2.3-%E2%80%90-Meta%E2%80%90Context-in-Conversational-AI)
 
 ### Explicit and Implicit Instruction
 
 - [Utilizing Explicit Instructions for Clarity](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/PE3.1-%E2%80%90-Utilizing-Explicit-Instructions-for-Clarity)
 - [Employing Implicit Guidance for Flexibility and Emergent Behavior](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/PE3.2-%E2%80%90-Employing-Implicit-Guidance)
 
-## **User-Centric AI Interaction and Learning**
+---
+
+## **3. User-Centric AI Interaction and Learning**
 
 ### Hyper-Personalization
 
@@ -163,3 +174,26 @@ Welcome to the Prompt-Engineering-Mastery wiki!
 - [Continuous Personalization](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/UC4.2-%E2%80%90-Continuous-Personalization)
 
 ---
+
+## **4. Advanced Topics**
+
+### Knowledge Representations
+
+- [Knowledge Maps](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/AT1.1-%E2%80%90-Knowledge-Maps)
+- [Semantic Graphs](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/AT1.2-%E2%80%90-Semantic-Graphs)
+- [Semantic Webs](https://github.com/nerority/Prompt-Engineering-Mastery/wiki/AT1.3-%E2%80%90-Semantic-Webs)
+
+---
+
+<div align="center">
+  <h2>Contact or Involvement</h2>
+  <a href="https://nerority.com"><kbd>🟢 Website</kbd></a>
+  <a href="https://www.linkedin.com/in/devin-pellegrino-gt/"><kbd>🔵 LinkedIn </kbd></a>
+  <a href="https://www.patreon.com/Nerority"><kbd> 🔴 Patreon </kbd></a>
+  <a href="https://discord.gg/jBKjsqA6pb"><kbd> ⚪ Discord </kbd></a>
+  <br>
+  <a href="https://github.com/nerority/Prompt-Engineering-Mastery"><kbd>Prompt Engineering</kbd></a>
+  <a href="https://github.com/nerority/Advanced-GPTs"><kbd>Advanced GPTs</kbd></a>
+  <a href="https://github.com/nerority/AI-Library"><kbd>Template Library</kbd></a>
+  <h3><i>By Devin Pellegrino @ 2024</i></h3>
+</div>
